@@ -9,8 +9,7 @@
 - 👨‍💻 I'm a software developer passionate about **AI, cybersecurity, and web development**<br>
 - 🚀 I enjoy building high-performance applications that solve real-world problems<br>
 - 🌱 Currently learning **cyber security** (Google Cyber Security Professional Certificate)<br>
-- 💡 Open to collaborations on innovative tech projects and open-source contributions<br>
-- 💬 Ask me about: Next.js, React, TypeScript, Tailwind CSS, Python, Django, FastAPI, PostgreSQL, SQL<br>
+- 💡 Open to collaborations on innovative tech projects<br>
 - 📫 Reach me at: **shafiropleh@gmail.com**
 
 ---
@@ -98,6 +97,6 @@
 
 ---
 
-[![](https://komarev.com/ghpvc/?username=salmanropleh&icon=0&color=0)](https://visitcount.itsvg.in)
+[![](https://komarev.com/ghpvc/?username=salmanropleh&icon=0&color=blue)](https://visitcount.itsvg.in)
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
