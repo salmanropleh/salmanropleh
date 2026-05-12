@@ -1,42 +1,49 @@
+<!-- Banner Image -->
 ![Salman Ropleh](./banner.png)
 
 <h3 align="center">Software Developer · Full-Stack · FastAPI · Next.js</h3>
 
 <p align="center">
-  <a href="mailto:shafiropleh@gmail.com">shafiropleh@gmail.com</a> &nbsp;·&nbsp;
-  <a href="https://instagram.com/am_ropleh">instagram.com/am_ropleh</a>
+  <a href="mailto:shafiropleh@gmail.com">📧 shafiropleh@gmail.com</a> &nbsp;·&nbsp;
+  <a href="https://instagram.com/am_ropleh">📷 @am_ropleh</a>
 </p>
 
+---
 
+# 💫 About Me:
 
-
-
-## 👨‍💻 About Me
-
-- I'm a software developer passionate about **AI, cybersecurity, and web development**
-- 🚀 I enjoy building high-performance applications that solve real-world problems
-- 🌱 Currently learning **cyber security** (Google Cyber Security Professional Certificate)
-- 💡 Open to collaborations on innovative tech projects and open-source contributions
-- 💬 Ask me about: Next.js, React, TypeScript, Tailwind CSS, Python, Django, FastAPI, PostgreSQL, SQL
+👋 Hi, I'm Salman Ropleh<br>
+- 👨‍💻 I'm a software developer passionate about **AI, cybersecurity, and web development**<br>
+- 🚀 I enjoy building high-performance applications that solve real-world problems<br>
+- 🌱 Currently learning **cyber security** (Google Cyber Security Professional Certificate)<br>
+- 💡 Open to collaborations on innovative tech projects and open-source contributions<br>
+- 💬 Ask me about: Next.js, React, TypeScript, Tailwind CSS, Python, Django, FastAPI, PostgreSQL, SQL<br>
+- 📫 Reach me at: **shafiropleh@gmail.com**
 
 ---
 
 ## 🌐 Socials
 
-📷 Instagram: [@am_ropleh](https://instagram.com/am_ropleh)  
-📧 Email: shafiropleh@gmail.com
+<p align="left">
+  <a href="mailto:shafiropleh@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://instagram.com/am_ropleh">
+    <img src="https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white" />
+  </a>
+</p>
 
 ---
 
-## 💻 Tech Stack
+# 💻 Tech Stack
 
 ### 🚀 Languages & Frameworks
 ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
 ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
 ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
 ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white)
+![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
 ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi)
 ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
@@ -73,12 +80,12 @@
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white)
 ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white)
-![AquaSec](https://img.shields.io/badge/aqua-%231904DA.svg?style=for-the-badge&logo=aqua&logoColor=#00B8D4)
+![Sentry](https://img.shields.io/badge/sentry-%23362D59.svg?style=for-the-badge&logo=sentry&logoColor=white)
+![AquaSec](https://img.shields.io/badge/aqua-%231904DA.svg?style=for-the-badge&logo=aqua&logoColor=white)
 ![Bitwarden](https://img.shields.io/badge/bitwarden-%23175DDC.svg?style=for-the-badge&logo=bitwarden&logoColor=white)
 ![TOR](https://img.shields.io/badge/tor-%237E4798.svg?style=for-the-badge&logo=tor-project&logoColor=white)
 ![Wireguard](https://img.shields.io/badge/wireguard-%2388171A.svg?style=for-the-badge&logo=wireguard&logoColor=white)
-![Splunk](https://img.shields.io/badge/splunk-%23000000.svg?style=for-the-badge&logo=splunk&logoColor=#FECB40)
-![Sentry](https://img.shields.io/badge/sentry-%23362D59.svg?style=for-the-badge&logo=sentry&logoColor=white)
+![Splunk](https://img.shields.io/badge/splunk-%23000000.svg?style=for-the-badge&logo=splunk&logoColor=white)
 
 ### 🔧 Version Control & Networking
 ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
@@ -86,26 +93,18 @@
 
 ---
 
-## 📊 GitHub Stats
-
-![Salman's GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=radical)
-
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?username=YOUR_USERNAME&theme=radical)
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=radical)
-
----
-
 ## 🏆 GitHub Trophies
-
-![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=YOUR_USERNAME&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+![](https://github-profile-trophy.vercel.app/?username=salmanropleh&theme=radical&no-frame=false&no-bg=true&margin-w=4)
 
 ---
 
 ## ✍️ Dev Quote
+![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
-![Dev Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+> *"Security is not a product, but a process." – Bruce Schneier*
 
 ---
 
-*“Security is not a product, but a process.” – Bruce Schneier*
+[![](https://komarev.com/ghpvc/?username=salmanropleh&icon=0&color=0)](https://visitcount.itsvg.in)
+
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
